@@ -1,0 +1,109 @@
+# Compiled binaries and executables
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Libraries (keep essential ones, ignore build artifacts)
+*.a
+*.lib
+!lib/libglfw3dll.a
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# VS Code workspace files (keep configuration)
+.vscode/
+!.vscode/tasks.json
+!.vscode/c_cpp_properties.json
+
+# Visual Studio files
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+.vs/
+
+# Build directories
+build/
+Build/
+BUILD/
+out/
+bin/
+debug/
+release/
+Debug/
+Release/
+x64/
+x86/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.log
+
+# OS specific files
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Project specific
+# Compiled cube executable
+cutable.exe
+
+# GLFW documentation (keep essential library files)
+glfw-3.4.bin.WIN64/docs/
+glfw-3.4.bin.WIN64/lib-vc*/
+glfw-3.4.bin.WIN64/lib-static-ucrt/
+
+# Keep these important files
+!glfw3.dll
+!src/
+!include/
+!*.cpp
+!*.c
+!*.h
+!*.hpp
+!*.md
+!README.md
+!LICENSE
